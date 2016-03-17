@@ -1,4 +1,4 @@
-from pydsa.sleep_sort import *
+from pydsa.sorting.sleep_sort import *
 from random import randint
 
 

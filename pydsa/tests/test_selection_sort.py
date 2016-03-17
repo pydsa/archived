@@ -1,4 +1,4 @@
-from pydsa.selection_sort import *
+from pydsa.sorting.selection_sort import *
 from random import randint
 
 
