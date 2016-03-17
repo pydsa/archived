@@ -1,4 +1,4 @@
-from pydsa.merge_sort import *
+from pydsa.sorting.merge_sort import *
 from random import randint
 
 
