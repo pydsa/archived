@@ -14,4 +14,3 @@ def linear_search(List, item):
     for i in range(0, index):
         if List[i] == item:
 	    return i
-    return i
