@@ -7,4 +7,5 @@ from .quick_sort import quick_sort
 from .sleep_sort import sleep_sort
 from .bfs import bfs
 from .binary_search import binary_search
-from .binary_search_recursive import binary_search_recursive
+from .heap_sort import heap_sort
+from .heapsort import heapsort

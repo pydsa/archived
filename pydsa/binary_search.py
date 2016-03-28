@@ -1,5 +1,4 @@
-def binary_search(items_list, item):
-
+def binary_search(items_list, item, recursive=False, first_ptr = -1, last_ptr = -1):
     """
     Searches the list 'items_list' for an item 'item' using binary search algorithm
 
@@ -10,24 +9,50 @@ def binary_search(items_list, item):
     >>> binary_search(a, 13)
     -1
 
+    Binary Search
+    Time Complexity:    
+        Average - O(logn)
+        Best - O(1)
+        Worst - O(1)
+    
+    Return value:   Index where element exists
+                    -1 if element not found
+
+    Input parameters: [items_list(List from which to search for item),
+                        item(Item to search for), recursive = True to run binary_search recursively]
+    
+    List provided should be sorted.
+    
     """
+    if first_ptr == last_ptr == -1:
+        first_ptr = 0
+        last_ptr = len(items_list) - 1
 
-    found = False
-    index = -1	#element not found
-    first_item = 0
-    last_item = len(items_list) - 1
-
-    while first_item <= last_item and not found:
-        midpoint = (first_item + last_item) // 2
-
-        if items_list[midpoint] == item:
-            found = True
-            index = items_list.index(item)
-
+    if recursive:
+        if last_ptr < first_ptr:
+            return -1 # element not found. 
         else:
-            if item < items_list[midpoint]:
-                last_item = midpoint - 1
-            else:
-                first_item = midpoint + 1
+            mid_ptr = first_ptr + ((last_ptr - first_ptr) // 2)
+            if item == items_list[mid_ptr]:
+                return mid_ptr
+            elif item < items_list[mid_ptr]:
+                return binary_search(items_list, item, True, first_ptr, mid_ptr - 1)
+            else: # item > items_list[mid_ptr] 
+                return binary_search(items_list, item, True, mid_ptr + 1, last_ptr)
 
-    return index	#change to "return found" if only boolean required
+    else:
+        found = False
+        index = -1	#element not found
+        first_ptr = 0
+        last_ptr = len(items_list) - 1
+        while first_ptr <= last_ptr and not found:
+            midpoint = (first_ptr + last_ptr) // 2
+            if items_list[midpoint] == item:
+                found = True
+                index = items_list.index(item)
+            else:
+                if item < items_list[midpoint]:
+                    last_ptr = midpoint - 1
+                else:
+                    first_ptr = midpoint + 1
+        return index	#change to "return found" if only boolean required
