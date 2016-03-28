@@ -1,0 +1,22 @@
+# Counting Sort
+# Complexity : O(n + (range of input))
+
+def counting_sort(array, maxval):
+    """
+    Sorts the list 'array' using counting sort
+
+    >>> from pydsa import counting_sort
+    >>> a = [5, 6, 1, 9, 3]
+    >>> counting_sort(a)
+    [1, 3, 5, 6, 9]
+
+    """
+    count = [0] * (maxval + 1)
+    for a in array:
+    	count[a] += 1
+    i = 0
+    for a in range(maxval + 1):
+    	for c in range(count[a]):
+    		array[i] = a
+    		i +=1
+    return array
