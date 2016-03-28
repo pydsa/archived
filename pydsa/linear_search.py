@@ -4,7 +4,7 @@ def linear_search(List, item):
     >>> from pydsa import linear_search
     >>> List = [3, 4, 6, 8, 12, 15, 26]
     >>> item = 4
-    >>> linear_search(a,n)
+    >>> linear_search(List, item)
     >>> 1
 
     """
