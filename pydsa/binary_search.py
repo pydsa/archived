@@ -19,7 +19,8 @@ def binary_search(items_list, item, recursive=False, first_ptr = -1, last_ptr = 
                     -1 if element not found
 
     Input parameters: [items_list(List from which to search for item),
-                        item(Item to search for), recursive = True to run binary_search recursively]
+                        item(Item to search for), recursive(optional) = True to run binary_search recursively,
+                        first_ptr(optional) = start of range inclusive, last_ptr(optional) = end of range inclusive]
     
     List provided should be sorted.
     
