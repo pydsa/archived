@@ -7,7 +7,7 @@ def counting_sort(array, maxval):
 
     >>> from pydsa import counting_sort
     >>> a = [5, 6, 1, 9, 3]
-    >>> counting_sort(a)
+    >>> counting_sort(a, 9)
     [1, 3, 5, 6, 9]
 
     """
