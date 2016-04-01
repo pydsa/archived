@@ -18,8 +18,8 @@ def binary_search(List, item):
         if item == List[mid]:
             return mid
         elif item < List[mid]:
-                last = mid
+                last = mid - 1
         else:
                 first = mid + 1
-    return None
+    return -1
 
