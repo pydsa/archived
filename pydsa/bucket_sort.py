@@ -13,7 +13,6 @@ def bucket_sort(A):
     """
     buckets = [[] for x in range(11)]
     for i, x in enumerate(A):
-        ##buckets[int(x*len(buckets))].append(x)
 	buckets[x//10].append(x)
     out = []
     for buck in buckets:
