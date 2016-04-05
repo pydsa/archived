@@ -18,4 +18,4 @@ def shell_sort(a):
                 j -= inc
             a[j] = temp
         inc = inc/2 if inc/2 else (0 if inc==1 else 1)
-	 return a
+    return a
