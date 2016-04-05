@@ -39,3 +39,8 @@ Sleep Sort
 ----------
 
 .. autofunction:: pydsa.sleep_sort
+
+Bucket Sort
+----------
+
+.. autofunction:: pydsa.bucket_sort
