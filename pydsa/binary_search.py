@@ -61,4 +61,4 @@ def binary_search(items_list, item,
                     last_ptr = midpoint - 1
                 else:
                     first_ptr = midpoint + 1
-        return Index  # change to "return found" if only boolean required
+        return index  # change to "return found" if only boolean required
