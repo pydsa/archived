@@ -10,6 +10,12 @@ def binary_search(items_list, item,
     3
     >>> binary_search(a, 13)
     -1
+    >>> binary_search(a, 13, True)
+    -1
+    >>> binary_search(a, 56, True)
+    6
+    >>> binary_search(a, 56, True, 0, 5)
+    -1
 
     Binary Search
     Time Complexity:
