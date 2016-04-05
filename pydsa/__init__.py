@@ -8,4 +8,3 @@ from .sleep_sort import sleep_sort
 from .bfs import bfs
 from .linear_search import linear_search
 from .binary_search import binary_search
-from .queue import *
