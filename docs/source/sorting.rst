@@ -39,3 +39,9 @@ Sleep Sort
 ----------
 
 .. autofunction:: pydsa.sleep_sort
+
+
+Radix Sort
+----------
+
+.. autofunction:: pydsa.radix_sort
