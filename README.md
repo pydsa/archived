@@ -79,3 +79,9 @@ Use github's Pull request/issues feature for all contributions.
 
 [![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/pydsa/pydsa/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
 
+## Contribution Workflow for newcomers
+
+Please refer to the [wiki page](https://github.com/pydsa/pydsa/wiki/Contributing-to-PyDSA) on how to contribute to PyDSA.
+
+
+
