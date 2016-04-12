@@ -1,6 +1,7 @@
-# Reference : https://en.wikibooks.org/wiki/Algorithm_Implementation/Sorting/Counting_sort
 # Counting Sort
 # Complexity : O(n + (range of input))
+# https://en.wikibooks.org/wiki/Algorithm_Implementation/Sorting/Counting_sort
+
 
 def counting_sort(array, maxval):
     """
@@ -14,10 +15,10 @@ def counting_sort(array, maxval):
     """
     count = [0] * (maxval + 1)
     for a in array:
-    	count[a] += 1
+        count[a] += 1
     i = 0
     for a in range(maxval + 1):
-    	for c in range(count[a]):
-    		array[i] = a
-    		i += 1
+        for c in range(count[a]):
+            array[i] = a
+            i += 1
     return array
