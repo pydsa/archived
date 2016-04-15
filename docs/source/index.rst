@@ -10,6 +10,7 @@ It is currently in it's initial phase of development.
    install.rst
    searching.rst
    sorting.rst
+   datastructure.rst
    license.rst
 
 
