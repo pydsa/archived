@@ -1,5 +1,4 @@
 from setuptools import setup
-
 setup(name='pydsa',
       version='0.1a1',
       description="Python Data Structure and Algorithms Library",
