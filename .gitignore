@@ -44,3 +44,10 @@ docs/sphinx/
 
 # Pycharm Generated files
 .idea/
+
+/dist/
+
+/build/
+
+/*.egg-info
+
