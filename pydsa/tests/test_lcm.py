@@ -1,7 +1,7 @@
 from pydsa.lcm import lcm
 
 
-def test_gcd():
+def test_lcm():
     assert lcm(4, 10) == 20
     assert lcm(80, 25) == 400
     assert lcm(41, 12) == 492
