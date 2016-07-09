@@ -13,5 +13,5 @@ def lcm(a, b):
     temp = a
     while (temp % b) != 0:
         temp += a
-        return temp
+    return temp
 
