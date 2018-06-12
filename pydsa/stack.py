@@ -1,42 +1,38 @@
-class Stack(object):
-    """
-    A stack is a container of objects that are inserted
-    and removed according to the last-in first-out (LIFO) principle.
+'''
+This is the implementation of stack using python3.So, stack works on principle
+'Last in First Out (FILO)'.This implementation uses adapter design pattern to
+adapt list class of python3.
+'''
 
-    >>> from pydsa import stack
-    >>> s = Stack()
-    >>> s.push(9)
-    >>> s.push(90)
-    >>> s.push(19)
-    >>> s.push(1)
-    >>> s.size()
-    4
-    >>> s.pop()
-    1
-    >>> s.pop()
-    19
-    """
-
+class Stack():
     def __init__(self):
-        self.List = []
-
-    def is_empty(self):
-        return self.List == []
-
-    def push(self, item):
-        """
-        Insert element in stack.
-        """
-        self.List.append(item)
-
-    def pop(self):
-        """
-        Remove element which inserted last in stack.
-        """
-        return self.List.pop()
+        self._stack = []         # empty list to store items
 
     def size(self):
-        """
-        Return size of stack.
-        """
-        return len(self.List)
+        '''return length of stack'''
+        return len(self._stack)
+
+    def push(self,item):
+        '''to add items in stack'''
+        self._stack.append(item)
+
+    def pop(self):
+        '''to remove the last item from stack'''
+        if len(self._stack) == 0:
+            print('Stack is Empty')
+        else:
+            return self._stack.pop()
+
+    def top(self):
+        '''it's only return the last inserted or top item of the stack'''
+        if len(self._stack) == 0:
+            print('Stack is Empty')
+        else:
+            return self._stack[-1]
+
+    def is_empty(self):
+        'check stack is empty or not.'
+        if len(self._stack) == 0:
+            return True
+        else:
+            return False
