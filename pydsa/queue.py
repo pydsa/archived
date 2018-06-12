@@ -5,7 +5,7 @@ adapt list class of python3.
 '''
 class Queue():
     def __init__(self):
-        self._queue = []           # list work as uqeue
+        self._queue = []           # list work as queue
 
     def size(self):
         'return length of queue'
