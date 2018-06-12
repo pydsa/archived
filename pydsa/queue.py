@@ -1,38 +1,38 @@
-class queue(object):
-    """
-    A queue is a container of objects (a linear collection)
-    that are inserted and removed according to the
-    first-in first-out (FIFO) principle.
-
-    >>> from pydsa import queue
-    >>> q = queue()
-    >>> q.enqueue(5)
-    >>> q.enqueue(8)
-    >>> q.enqueue(19)
-    >>> q.dequeue()
-    5
-    """
-
+'''
+This is the implementation of queue in python 3.So, queue works on principle
+'First in First Out (FIFO)'.This implementation uses adapter design pattern to
+adapt list class of python3.
+'''
+class Queue():
     def __init__(self):
-        self.List = []
-
-    def isEmpty(self):
-        return self.List == []
-
-    def enqueue(self, item):
-        """
-        Insert element in queue.
-        """
-        self.List.append(item)
-
-    def dequeue(self):
-        """
-        Remove element from front of the Queue.
-        """
-        return self.List.pop(0)
+        self._queue = []           # list work as uqeue
 
     def size(self):
-        """
-        Return size of Queue.
-        """
-        return len(self.List)
+        'return length of queue'
+        return len(self._queue)
+
+    def enqueue(self,item):
+        'add item to the queue'
+        self._queue.append(item)
+
+    def dequeue(self):
+        'remove the first item'
+        if len(self._queue) == 0:
+            print('Queue is empty')
+        else:
+            self._queue.pop(0)
+
+    def first(self):
+        'return the first item of queue'
+        if len(self._queue) == 0:
+            print('Queue is empty')
+        else:
+            return self._queue[0]
+
+
+    def is_empty(self):
+        'check queue is empty or not.'
+        if len(self._queue) == 0:
+            retrun True
+        else:
+            return False
